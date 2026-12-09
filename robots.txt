@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /superadmin
+Disallow: /admin
+Disallow: /auditor
+Disallow: /my-courses
+Disallow: /my-certificates
+Disallow: /learn-course
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /change-password
+Disallow: /courses/*/checkout
+
+Sitemap: https://bizzcheck.in/sitemap.xml
