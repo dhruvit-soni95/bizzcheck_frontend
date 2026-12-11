@@ -26,22 +26,12 @@
          FAVICON
     ====================================================== -->
 
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="/bizzcheck.svg"
-    />
-
-    <link
-      rel="shortcut icon"
-      type="image/svg+xml"
-      href="/bizzcheck.svg"
-    />
-
-    <link
-      rel="apple-touch-icon"
-      href="/bizzcheck.svg"
-    />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="icon" type="image/svg+xml" href="/bizzcheck.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- =====================================================
          PRIMARY SEO (each page updates these while it runs:
@@ -60,6 +50,8 @@
       content="restaurant audit, food safety audit, hygiene audit, restaurant inspection, kitchen audit, FSSAI compliance, FSSAI registration, HACCP consultation, food safety training, cloud kitchen audit, cafe audit, hotel food safety audit, BizzCheck"
     />
 
+    <meta name="application-name" content="BizzCheck" />
+    <meta name="apple-mobile-web-app-title" content="BizzCheck" />
     <meta name="author" content="BizzCheck" />
     <meta name="publisher" content="BizzCheck" />
     <meta name="designer" content="DVT Technologies" />
@@ -73,7 +65,11 @@
 
     <!-- Business contact -->
     <meta name="contact" content="bizzcheck07@gmail.com" />
-    <meta name="geo.region" content="IN" />
+    <meta name="geo.region" content="IN-GJ" />
+    <meta name="geo.placename" content="Anand, Gujarat, India" />
+
+    <!-- Google Search Console: paste your verification tag here, e.g.
+    <meta name="google-site-verification" content="YOUR-CODE" /> -->
 
     <!-- =====================================================
          OPEN GRAPH / FACEBOOK / WHATSAPP
@@ -88,7 +84,9 @@
       property="og:description"
       content="Food safety and hygiene audits, FSSAI and HACCP compliance support, digital reports and training for restaurants, cafes, cloud kitchens and hotels."
     />
-    <meta property="og:image" content="https://bizzcheck.in/images/logo.png" />
+    <meta property="og:image" content="https://bizzcheck.in/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="BizzCheck - Audit. Assure. Grow." />
 
     <!-- =====================================================
@@ -101,7 +99,7 @@
       name="twitter:description"
       content="Food safety and hygiene audits, FSSAI and HACCP compliance support, digital reports and training for food businesses."
     />
-    <meta name="twitter:image" content="https://bizzcheck.in/images/logo.png" />
+    <meta name="twitter:image" content="https://bizzcheck.in/images/og-image.png" />
     <meta name="twitter:image:alt" content="BizzCheck - Audit. Assure. Grow." />
 
     <!-- =====================================================
@@ -114,6 +112,7 @@
         "@type": "ProfessionalService",
         "@id": "https://bizzcheck.in/#business",
         "name": "BizzCheck",
+        "alternateName": ["Bizz Check", "BIZZCHECK", "BizzCheck India", "bizzcheck.in"],
         "url": "https://bizzcheck.in",
         "logo": "https://bizzcheck.in/images/logo.png",
         "image": "https://bizzcheck.in/images/logo.png",
@@ -122,7 +121,7 @@
         "email": "bizzcheck07@gmail.com",
         "telephone": "+918866817871",
         "areaServed": { "@type": "Country", "name": "India" },
-        "address": { "@type": "PostalAddress", "addressCountry": "IN" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Anand", "addressRegion": "Gujarat", "addressCountry": "IN" },
         "contactPoint": [
           {
             "@type": "ContactPoint",
@@ -140,10 +139,30 @@
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": "https://bizzcheck.in/#website",
         "name": "BizzCheck",
-        "url": "https://bizzcheck.in",
+        "alternateName": ["Bizz Check", "BIZZCHECK", "bizzcheck.in"],
+        "url": "https://bizzcheck.in/",
+        "inLanguage": "en-IN",
         "publisher": { "@id": "https://bizzcheck.in/#business" },
         "creator": { "@type": "Organization", "name": "DVT Technologies" }
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "BizzCheck main pages",
+        "itemListElement": [
+          { "@type": "SiteNavigationElement", "position": 1, "name": "Services", "url": "https://bizzcheck.in/services" },
+          { "@type": "SiteNavigationElement", "position": 2, "name": "Request an Audit", "url": "https://bizzcheck.in/audits" },
+          { "@type": "SiteNavigationElement", "position": 3, "name": "Food Safety Courses", "url": "https://bizzcheck.in/courses" },
+          { "@type": "SiteNavigationElement", "position": 4, "name": "About BizzCheck", "url": "https://bizzcheck.in/about" },
+          { "@type": "SiteNavigationElement", "position": 5, "name": "Contact", "url": "https://bizzcheck.in/contact" },
+          { "@type": "SiteNavigationElement", "position": 6, "name": "FAQ", "url": "https://bizzcheck.in/faq" },
+          { "@type": "SiteNavigationElement", "position": 7, "name": "Careers", "url": "https://bizzcheck.in/careers" }
+        ]
       }
     </script>
 
@@ -162,15 +181,33 @@
       crossorigin
     />
 
-    <script type="module" crossorigin src="/assets/index-D88GFvq4.js"></script>
+    <script type="module" crossorigin src="/assets/index-CfLnX4Dx.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-BKv9ahyP.js">
     <link rel="modulepreload" crossorigin href="/assets/charts-Db7Wm3GV.js">
     <link rel="modulepreload" crossorigin href="/assets/utilities-BaX8H5RR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-Co_Osp5J.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DoSpJBHn.css">
   </head>
 
   <body>
     <div id="root"></div>
+
+    <!-- Plain version for crawlers and browsers without JavaScript -->
+    <noscript>
+      <div style="font-family:Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#062F2A">
+        <h1>BizzCheck - Restaurant Audit, Food Safety Inspection &amp; Compliance</h1>
+        <p>BizzCheck (Audit. Assure. Grow.) provides restaurant, cafe, cloud kitchen and hotel audits, food safety and hygiene inspections, FSSAI and HACCP compliance support, digital audit reports and online food safety training. Based in Anand, Gujarat, India.</p>
+        <p>Email: <a href="mailto:bizzcheck07@gmail.com">bizzcheck07@gmail.com</a> | Phone: <a href="tel:+918866817871">+91 88668 17871</a></p>
+        <ul>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/audits">Request an Audit</a></li>
+          <li><a href="/courses">Food Safety Courses</a></li>
+          <li><a href="/about">About BizzCheck</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/careers">Careers</a></li>
+        </ul>
+      </div>
+    </noscript>
 
   </body>
 </html>
